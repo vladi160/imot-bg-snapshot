@@ -10,6 +10,10 @@
     "api-client",
     "cli"
   ],
+"homepage": "https://github.com/vladi160/imot-bg-snapshot#readme",
+"bugs": {
+  "url": "https://github.com/vladi160/imot-bg-snapshot/issues"
+},
   "author": "",
   "license": "MIT",
   "type": "module",
@@ -43,6 +47,6 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/vladi160/imot-bg-snapshot.git"
   }
 }
