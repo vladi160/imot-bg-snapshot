@@ -1,0 +1,48 @@
+{
+  "name": "imot-bg-snapshot",
+  "version": "1.0.0",
+  "description": "Fetch a full snapshot of your imot.bg adverts via their Import API — paginated, with full details and images.",
+  "keywords": [
+    "imot.bg",
+    "imotbg",
+    "real-estate",
+    "bulgaria",
+    "api-client",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "bin": {
+    "imot-bg-snapshot": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^7.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
