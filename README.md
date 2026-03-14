@@ -103,7 +103,7 @@ import { login, fetchAdvertsPage, fetchAdvertDetail } from "imot-bg-snapshot";
 
 const token = await login(username, password);
 const page1 = await fetchAdvertsPage(token, 1 /* pn */, 1 /* page */);
-const detail = await fetchAdvertDetail(token, "1a173628449296465");
+const detail = await fetchAdvertDetail(token, "{IDS}");
 ```
 
 ---
@@ -116,9 +116,9 @@ const detail = await fetchAdvertDetail(token, "1a173628449296465");
   "totalAdverts": 451,
   "adverts": [
     {
-      "ida": "1a173628449296465",
-      "code": "RQAYL9a1",
-      "pubtime": "1754221850",
+      "ida": "{IDS}",
+      "code": "CODE",
+      "pubtime": "1754341860",
       "rub": "1",
       "type_home": "1",
       "price": "83573",
@@ -129,11 +129,11 @@ const detail = await fetchAdvertDetail(token, "1a173628449296465");
       "extinfo": "Описание на имота...",
       "extri": ["53"],
       "picts": [
-        { "file": "1a173628449296465_ow.jpg" },
-        { "file": "1a173628449296465_qM.jpg" }
+        { "file": "{IDS}_ow.jpg" },
+        { "file": "{IDS}_qM.jpg" }
       ],
-      "title": "Продава 1-СТАЕН, област Бургас, с. Лозенец",
-      "pict": "//cdn3.focus.bg/imot/photosimotbg/1/465/big/1a173628449296465_ow.jpg"
+      "title": "TITLE_HERE",
+      "pict": "//cdn3.focus.bg/imot/photosimotbg/1/465/big/{IDS}_ow.jpg"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "name": "imot-bg-snapshot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Fetch a full snapshot of your imot.bg adverts via their Import API — paginated, with full details and images.",
   "keywords": [
     "imot.bg",
@@ -22,7 +22,7 @@
     }
   },
   "bin": {
-    "imot-bg-snapshot": "./dist/cli.js"
+    "imot-bg-snapshot": "dist/cli.js"
   },
   "files": [
     "dist"

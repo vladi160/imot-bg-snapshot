@@ -48,7 +48,7 @@ export interface ImotBgConfig {
 
 /** A single advert picture returned by the load API. */
 export interface ImotBgPicture {
-  /** Bare filename as stored on imot.bg, e.g. "1a173628449296465_ow.jpg" */
+  /** Bare filename as stored on imot.bg, e.g. "{IDS}_ow.jpg" */
   file: string;
 }
 
@@ -56,7 +56,7 @@ export interface ImotBgPicture {
 export interface ImotBgAdvert {
   /** imot.bg advert ID (17 chars) */
   ida: string;
-  /** imot.bg short code (e.g. "RQAYL9a1") */
+  /** imot.bg short code (e.g. "CODE") */
   code?: string;
   /** Unix timestamp of last edit — needed to send updates */
   pubtime?: string;
